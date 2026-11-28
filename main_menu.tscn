@@ -1,0 +1,82 @@
+[gd_scene format=3 uid="uid://cfpcwlsbuf25m"]
+
+[ext_resource type="Script" uid="uid://jgtddrx6ipm5" path="res://main_menu.gd" id="1_06t4h"]
+
+[node name="MainMenu" type="MarginContainer" unique_id=50958968]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_06t4h")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2030899316]
+layout_mode = 2
+color = Color(0.012339055, 0.12099952, 0.10062937, 1)
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=467804411]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=545003201]
+layout_mode = 2
+
+[node name="CenterContainer" type="CenterContainer" parent="CenterContainer/VBoxContainer" unique_id=1222423772]
+layout_mode = 2
+
+[node name="Title" type="Label" parent="CenterContainer/VBoxContainer/CenterContainer" unique_id=1161037093]
+layout_mode = 2
+theme_override_font_sizes/font_size = 35
+text = "How To Organize Your Computer 101"
+
+[node name="CenterContainer2" type="CenterContainer" parent="CenterContainer/VBoxContainer" unique_id=13294187]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/VBoxContainer/CenterContainer2" unique_id=259300525]
+layout_mode = 2
+
+[node name="CenterContainer" type="CenterContainer" parent="CenterContainer/VBoxContainer/CenterContainer2/VBoxContainer" unique_id=270905650]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CenterContainer/VBoxContainer/CenterContainer2/VBoxContainer/CenterContainer" unique_id=1002220925]
+layout_mode = 2
+
+[node name="Selector" type="Label" parent="CenterContainer/VBoxContainer/CenterContainer2/VBoxContainer/CenterContainer/HBoxContainer" unique_id=843552669]
+custom_minimum_size = Vector2(10, 0)
+layout_mode = 2
+text = ">"
+
+[node name="Option" type="Label" parent="CenterContainer/VBoxContainer/CenterContainer2/VBoxContainer/CenterContainer/HBoxContainer" unique_id=2082661549]
+custom_minimum_size = Vector2(62, 0)
+layout_mode = 2
+text = "Levels"
+
+[node name="CenterContainer2" type="CenterContainer" parent="CenterContainer/VBoxContainer/CenterContainer2/VBoxContainer" unique_id=1717939914]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CenterContainer/VBoxContainer/CenterContainer2/VBoxContainer/CenterContainer2" unique_id=1467304082]
+layout_mode = 2
+
+[node name="Selector" type="Label" parent="CenterContainer/VBoxContainer/CenterContainer2/VBoxContainer/CenterContainer2/HBoxContainer" unique_id=1927692275]
+custom_minimum_size = Vector2(10, 0)
+layout_mode = 2
+text = ">"
+
+[node name="Option" type="Label" parent="CenterContainer/VBoxContainer/CenterContainer2/VBoxContainer/CenterContainer2/HBoxContainer" unique_id=526301513]
+layout_mode = 2
+text = "Settings"
+
+[node name="CenterContainer3" type="CenterContainer" parent="CenterContainer/VBoxContainer/CenterContainer2/VBoxContainer" unique_id=1990057586]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CenterContainer/VBoxContainer/CenterContainer2/VBoxContainer/CenterContainer3" unique_id=1980585527]
+layout_mode = 2
+
+[node name="Selector" type="Label" parent="CenterContainer/VBoxContainer/CenterContainer2/VBoxContainer/CenterContainer3/HBoxContainer" unique_id=1685407558]
+custom_minimum_size = Vector2(10, 0)
+layout_mode = 2
+text = ">"
+
+[node name="Option" type="Label" parent="CenterContainer/VBoxContainer/CenterContainer2/VBoxContainer/CenterContainer3/HBoxContainer" unique_id=1800483718]
+custom_minimum_size = Vector2(62, 0)
+layout_mode = 2
+text = "Exit"

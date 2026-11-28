@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://by1udss7ii5am" path="res://Sprite-0001.png" id="3_112p8"]
 [ext_resource type="PackedScene" uid="uid://dqnprfpwo3uud" path="res://file.tscn" id="4_e2u21"]
 [ext_resource type="Script" uid="uid://uxlm3p7ivr4k" path="res://dyingg.gd" id="5_bss38"]
+[ext_resource type="Script" uid="uid://dnwcr0mxamgx1" path="res://youdidit.gd" id="6_tda05"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ovtm7"]
 size = Vector2(23, 27.5)
@@ -71,8 +72,9 @@ position = Vector2(604, 464)
 [node name="File6" parent="." unique_id=837717239 instance=ExtResource("4_e2u21")]
 position = Vector2(320, 534)
 
-[node name="dyingg" type="Area2D" parent="." unique_id=1260318422]
+[node name="dyingg" type="Area2D" parent="." unique_id=1260318422 node_paths=PackedStringArray("win")]
 script = ExtResource("5_bss38")
+win = NodePath("../CanvasLayer/gameovercausedeath")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="dyingg" unique_id=1365930712]
 shape = SubResource("WorldBoundaryShape2D_ovtm7")
@@ -95,9 +97,9 @@ offset_bottom = 23.0
 text = "You deleted everything in: Desktop
 Yay"
 
-[node name="youdidit" type="Area2D" parent="." unique_id=427430884 node_paths=PackedStringArray("win")]
-script = ExtResource("5_bss38")
-win = NodePath("../CanvasLayer/Label")
+[node name="youdidit" type="Area2D" parent="." unique_id=427430884 node_paths=PackedStringArray("ded")]
+script = ExtResource("6_tda05")
+ded = NodePath("../CanvasLayer/Label")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="youdidit" unique_id=1966248562]
 position = Vector2(1079, 560)

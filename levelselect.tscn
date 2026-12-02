@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://8j3rm5jcqcyr"]
 
+[ext_resource type="Script" uid="uid://cpfcnao0kagh7" path="res://levelselect.gd" id="1_aa143"]
 [ext_resource type="FontFile" uid="uid://tipcrmadn60g" path="res://Silkscreen-Regular.ttf" id="1_pfsfy"]
 [ext_resource type="Texture2D" uid="uid://c4766h1rbygmh" path="res://images/leveluns.png" id="2_eo15b"]
 [ext_resource type="Texture2D" uid="uid://d04hk8wnoveu7" path="res://images/leveluns_locked.png" id="3_aa143"]
@@ -10,6 +11,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_aa143")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=68413858]
 layout_mode = 2
@@ -19,6 +21,7 @@ color = Color(0.13333334, 0.1254902, 0.20392157, 1)
 layout_mode = 2
 
 [node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=2098534450]
+custom_minimum_size = Vector2(0, 380)
 layout_mode = 2
 theme_override_constants/separation = 18
 
